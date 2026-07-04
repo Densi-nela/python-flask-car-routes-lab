@@ -5,7 +5,7 @@ app = Flask(__name__)
 @app.route("/")
 def home ():
   return "Welcome to Flatiron Cars"
-@app.route("/<model>")
+@app.route("/car/<model>")
 def car_model(model):
 
     if model in existing_models:
